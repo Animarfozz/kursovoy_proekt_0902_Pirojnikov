@@ -1,0 +1,122 @@
+:root {
+    --dark-blue: #0a1f3d;
+    --medium-blue: #1a365d;
+    --accent-blue: #2d5aa0;
+    --light-blue: #e8f0fe;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+}
+
+.shapka {
+    background-color: var(--dark-blue);
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.logo {
+    font-weight: 700;
+    font-size: 24px;
+    color: white;
+    text-decoration: none;
+}
+
+.logo:hover {
+    color: var(--light-blue);
+}
+
+.navigaciya .nav-link {
+    color: rgba(255,255,255,0.9) !important;
+    font-weight: 500;
+    margin: 0 8px;
+    transition: all 0.3s;
+}
+
+.navigaciya .nav-link:hover {
+    color: white !important;
+    transform: translateY(-2px);
+}
+
+.vhod-btn {
+    background-color: var(--accent-blue);
+    border: none;
+    color: white;
+    padding: 8px 20px;
+    border-radius: 4px;
+    transition: all 0.3s;
+}
+
+.vhod-btn:hover {
+    background-color: #3a6bc0;
+    transform: translateY(-2px);
+}
+
+.futer {
+    background-color: var(--dark-blue);
+    color: rgba(255,255,255,0.8);
+    padding: 50px 0 20px;
+}
+
+.futer-nazvanie {
+    color: white;
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.futer-svyaz {
+    list-style: none;
+    padding: 0;
+}
+
+.futer-svyaz li {
+    margin-bottom: 8px;
+}
+
+.futer-navigaciya a {
+    color: rgba(255,255,255,0.8);
+    text-decoration: none;
+    display: block;
+    margin-bottom: 8px;
+    transition: color 0.3s;
+}
+
+.futer-navigaciya a:hover {
+    color: white;
+}
+
+.sots-seti a {
+    color: rgba(255,255,255,0.8);
+    font-size: 20px;
+    margin-right: 15px;
+    transition: color 0.3s;
+}
+
+.sots-seti a:hover {
+    color: white;
+}
+
+.avtorskie-prava {
+    border-top: 1px solid rgba(255,255,255,0.1);
+    margin-top: 40px;
+    padding-top: 20px;
+    text-align: center;
+    font-size: 14px;
+    color: rgba(255,255,255,0.6);
+}
+
+.fi 
+{
+    text-decoration: none;
+    color: white;
+}
+
+.page-title {
+    color: var(--dark-blue);
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 50px;
+    font-size: 2.5rem;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+}
